@@ -1,0 +1,6 @@
+{
+  "name": "Hacker Simulator",
+  "description": "A cinematic cyberpunk hacker terminal movie simulator featuring canvas Matrix digital rain, draggable dashboard panels, networks scans, custom themes, and audio tone diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
